@@ -7,8 +7,7 @@ Founder of **[KnotAI](https://knotai.study)** — a vocabulary learning app powe
 
 ## 🛠 Stack
 
-`Python` · `FastAPI` · `PostgreSQL` · `Redis` · `Celery`  
-`TypeScript` · `React` · `OpenAI API`
+`Python` · `FastAPI` · `Django`  · `SQL` · `Redis` · `Celery` 
 
 ---
 
